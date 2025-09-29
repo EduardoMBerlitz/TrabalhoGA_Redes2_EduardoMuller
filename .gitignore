@@ -1,0 +1,23 @@
+# VirtualBox
+*.vdi
+*.vbox
+*.vbox-prev
+*.log
+VirtualBox VMs/
+
+# Pacotes de captura grandes
+*.pcap
+*.pcapng
+
+# Arquivos temporários
+*.swp
+*.tmp
+*.bak
+*~
+*.lock
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
